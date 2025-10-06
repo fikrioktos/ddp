@@ -1,0 +1,53 @@
+import turtle as ttl
+
+
+ttl.bgcolor("cyan")
+ttl.shape("turtle")
+ttl.width(5)
+ttl.speed(3)
+ttl.color("black")
+ttl.fillcolor("red")
+ttl.begin_fill()
+ttl.penup()
+
+ttl.goto(-150, 150)
+ttl.pendown()
+ttl.forward(200)
+ttl.right(90)
+ttl.forward(150)
+ttl.right(90)
+ttl.forward(200)
+ttl.right(90)
+ttl.forward(150)
+ttl.end_fill()
+
+ttl.fillcolor("black")
+ttl.begin_fill()
+ttl.right(90)
+ttl.forward(200)
+ttl.left(120)
+ttl.forward(200)
+ttl.left(120)
+ttl.forward(200)
+# ttl.left(150)
+# ttl.forward(200)
+# ttl.end_fill()
+
+# ttl.penup()
+# ttl.fillcolor("brown")
+# ttl.goto(-130, 0)
+# ttl.pendown()
+# ttl.begin_fill()
+# ttl.left(90)
+# ttl.forward(50)
+# ttl.right(90)
+# ttl.forward(20)
+# ttl.right(90)
+# ttl.forward(50)
+
+    
+ttl.end_fill() 
+ttl.penup()
+ttl.hideturtle()
+ttl.exitonclick()
+
